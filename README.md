@@ -9,6 +9,7 @@ npm install
 ### Variables de Entorno
 ```
 export SECRET=devsecret
+export PORT=port
 ```
 
 
